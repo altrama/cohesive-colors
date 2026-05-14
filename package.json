@@ -35,7 +35,7 @@
     "clipboard": "^1.5.15",
     "colorblendjs": "^0.1.2",
     "jsonp": "^0.2.0",
-    "lodash": "^4.7.0",
+    "lodash": "^4.18.1",
     "randomcolor": "^0.5.3",
     "react": "^15.6.1",
     "react-click-outside": "github:tj/react-click-outside",
